@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "museum-weibo-sync",
+  "main": "src/index.js",
+  "compatibility_date": "2026-10-26",
+  "triggers": {
+    "crons": ["15 * * * *"]
+  },
+  "vars": {
+    "WEIBO_UID": "7734200964",
+    "WEIBO_DISPLAY_NAME": "笑谈间气吐霓虹·",
+    "SYNC_PAGES": "2",
+    "SYNC_POST_LIMIT": "2"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "museum-weibo-sync",
+      "database_id": "REPLACE_WITH_D1_DATABASE_ID"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "museum-weibo-media"
+    }
+  ]
+}
